@@ -1,0 +1,34 @@
+LAYEREDY PROPRIETARY LICENSE
+Version 1.0
+
+IMPORTANT — READ CAREFULLY BEFORE USING THIS SOFTWARE
+This License Agreement ("License") is a legal agreement between you ("Licensee") and Layeredy Software ("Licensor"), the creator and owner of the Announce client script and all associated source code (the "Script"). By accessing, copying, hosting, or using the Script in any way, you agree to be bound by the terms of this License. If you do not agree to these terms, you must not use the Script.
+
+1. Grant of Use
+Subject to the terms and conditions of this License, Licensor grants Licensee a limited, non-exclusive, non-transferable, non-sublicensable right to host and serve the Script on Licensee's own website or web infrastructure solely for the purpose of operating the Announce service as provided by Layeredy Software at lyrdy.co/announce.
+This grant does not transfer any ownership, intellectual property rights, or any other rights to Licensee beyond what is explicitly stated in Section 1.
+2. Restrictions
+Licensee shall NOT, under any circumstances:
+  (a)  Modify, alter, edit, adapt, translate, or create derivative works of the Script or any portion thereof, including but not limited to changing variable names, restructuring logic, minifying, obfuscating, or deobfuscating the code;
+  (b)  Redistribute, sublicense, sell, rent, lease, transfer, or otherwise make the Script available to any third party;
+  (c)  Use the Script in connection with any service, platform, or product other than the official Announce service operated by Layeredy Software at lyrdy.co/announce;
+  (d)  Remove, obscure, or alter any copyright notice, proprietary legend, trademark, or attribution present in or accompanying the Script;
+  (e)  Use the Script as a template, reference, or basis for building a competing or similar product or service.
+3. Source Availability
+The Script is made available in source-readable form solely for the purposes of transparency and auditability. Licensee acknowledges that the ability to read the source code confers no rights beyond those explicitly granted in Section 1, and does not constitute an open-source license of any kind.
+4. Ownership and Intellectual Property
+The Script, including all source code, logic, structure, and documentation, is and shall remain the sole and exclusive property of Layeredy Software. This License does not transfer any intellectual property rights to Licensee. All rights not expressly granted herein are reserved by Licensor.
+5. Termination
+This License is effective until terminated. Licensor may terminate this License immediately and without notice if Licensee breaches any term of this License. Upon termination, Licensee must immediately cease all use and hosting of the Script and destroy any copies in Licensee's possession or control.
+Sections 4, 6, 7, and 8 shall survive termination of this License.
+6. Disclaimer of Warranties
+THE SCRIPT IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. LICENSOR DOES NOT WARRANT THAT THE SCRIPT WILL BE ERROR-FREE, UNINTERRUPTED, OR COMPATIBLE WITH ANY PARTICULAR ENVIRONMENT.
+7. Limitation of Liability
+TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL LAYEREDY BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES ARISING OUT OF OR RELATING TO THE USE OR INABILITY TO USE THE SCRIPT, EVEN IF LAYEREDY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+8. General
+This License constitutes the entire agreement between the parties with respect to the Script and supersedes all prior or contemporaneous understandings regarding the subject matter herein.
+If any provision of this License is held invalid or unenforceable, the remaining provisions shall continue in full force and effect.
+Failure by Licensor to enforce any provision of this License shall not constitute a waiver of Licensor's right to enforce such provision in the future.
+
+Copyright © Layeredy Software. All rights reserved.
+For licensing inquiries, contact us at legal@layeredy.com.
